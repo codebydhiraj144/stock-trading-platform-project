@@ -71,6 +71,7 @@ Stock-Trading-Platform/
 └── README.md
 ```
 
+
 ## ⚙️ Installation and Setup
 
 ### Prerequisites
@@ -93,14 +94,14 @@ cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder and add your configuration:
+Create a `.env` file inside the backend folder:
 
 ```env
 PORT=3002
 MONGO_URL=your_mongodb_connection_string
 ```
 
-Replace `MONGO_URL` with the exact environment variable name used in your backend code.
+Use the exact environment variable name expected by your backend code.
 
 Start the backend:
 
@@ -126,34 +127,35 @@ Open another terminal:
 cd dashboard
 npm install
 npm start
+```
 
 ## 📸 Screenshots
 
 ### 1. Main Dashboard
-<img width="1912" height="907" alt="Screenshot 2026-12-19 211105" src="https://github.com/user-attachments/assets/a328d4b9-c93a-46a8-9273-ec7e0d98d0da" />
 
-<img width="1902" height="892" alt="Screenshot 2026-12-19 211044" src="https://github.com/user-attachments/assets/555eb7df-115a-49a3-ae11-e6fb29f309a6" />
+<img width="900" alt="Main Dashboard" src="https://github.com/user-attachments/assets/a328d4b9-c93a-46a8-9273-ec7e0d98d0da" />
+
+<img width="900" alt="Dashboard Overview" src="https://github.com/user-attachments/assets/555eb7df-115a-49a3-ae11-e6fb29f309a6" />
 
 ### 2. Holdings & Portfolio
 
-<img width="1907" height="903" alt="Screenshot 2026-12-19 211225" src="https://github.com/user-attachments/assets/512d2b83-7556-40eb-91dd-f9683b2238d6" />
+<img width="900" alt="Holdings" src="https://github.com/user-attachments/assets/512d2b83-7556-40eb-91dd-f9683b2238d6" />
 
-<img width="1915" height="912" alt="Screenshot 2026-12-19 211240" src="https://github.com/user-attachments/assets/0e846642-70d8-4c7c-bb94-b0bb75398fea" />
+<img width="900" alt="Portfolio Overview" src="https://github.com/user-attachments/assets/0e846642-70d8-4c7c-bb94-b0bb75398fea" />
 
+### 3. Orders
 
+<img width="900" alt="Orders" src="https://github.com/user-attachments/assets/30933067-bcd6-4fc1-b442-8bd1910026f4" />
 
-###3. orders
-<img width="1895" height="910" alt="Screenshot 2026-12-19 211156" src="https://github.com/user-attachments/assets/30933067-bcd6-4fc1-b442-8bd1910026f4" />
+### 4. Buy and Sell
 
-###4. buy and sell
-<img width="1900" height="890" alt="Screenshot 2026-12-19 211339" src="https://github.com/user-attachments/assets/c0098f99-a8dd-43b9-a193-7180f43bf469" />
+<img width="900" alt="Buy Interface" src="https://github.com/user-attachments/assets/c0098f99-a8dd-43b9-a193-7180f43bf469" />
 
-<img width="1915" height="908" alt="Screenshot 2026-12-19 211321" src="https://github.com/user-attachments/assets/4ab815cd-74dc-4631-89e7-660160c015db" />
+<img width="900" alt="Sell Interface" src="https://github.com/user-attachments/assets/4ab815cd-74dc-4631-89e7-660160c015db" />
 
-###position
-<img width="1896" height="905" alt="Screenshot 2026-12-19 211255" src="https://github.com/user-attachments/assets/0664c441-deb0-4182-a8eb-0d02f1a821c0" />
+### 5. Positions
 
-
+<img width="900" alt="Positions" src="https://github.com/user-attachments/assets/0664c441-deb0-4182-a8eb-0d02f1a821c0" />
 
 ## 🔮 Future Improvements
 
