@@ -1,115 +1,148 @@
 📈 Stock Trading Platform – Zerodha Clone
 
-A full-stack stock trading simulation platform inspired by Zerodha, built using React.js, Node.js, Express.js, and MongoDB. This application allows users to explore stock market data, manage virtual portfolios, monitor holdings, and simulate buy and sell operations.
+A full-stack stock trading simulation platform inspired by Zerodha, built using React.js, Node.js, Express.js, and MongoDB.
+
+The application allows users to explore stock market data, manage virtual portfolios, monitor holdings, and simulate buy and sell operations.
 
 🚀 Live Demo
+
 Landing Page: View Live Website
+
 Trading Dashboard: View Dashboard
-GitHub Repository: View Source Code
+
+GitHub: View Source Code
 
 🛠️ Tech Stack
+
 Frontend
+
 React.js
+
 JavaScript (ES6+)
+
 React Router
+
 Axios
+
 Chart.js
+
 Material UI / Bootstrap
+
 Backend
+
 Node.js
+
 Express.js
+
 RESTful APIs
+
 Mongoose
+
 bcryptjs
+
 Database
+
 MongoDB
+
 Deployment
+
 Vercel
+
 Render
 
 ✨ Key Features
 
 1. User Authentication
-User registration and login functionality.
+
+User registration and login.
+
 Password hashing using bcryptjs.
+
 User-specific portfolio data retrieval.
 
 2. Interactive Trading Dashboard
-Dashboard displaying portfolio information.
-Stock watchlist to monitor selected stocks.
+
+Portfolio information and dashboard.
+
+Stock watchlist.
+
 Holdings and positions management.
-Order history to review simulated transactions.
+
+Order history.
 
 3. Buy and Sell Operations
+
 Simulated stock buying and selling.
+
 Interactive Buy/Sell interface.
 
-Updates to holdings and positions after trading operations.
+Updates holdings and positions after trading operations.
 
 4. Stock Market Data
-Integrated Yahoo Finance API to fetch stock market quotes.
+
+Yahoo Finance API integration for stock market quotes.
+
 Fallback price simulation when market data is unavailable.
 
 5. Portfolio Analytics
-Displays investment and portfolio information.
-Interactive charts and profit/loss visualizations using Chart.js.
 
-.
+Portfolio and investment information.
+
+Interactive profit/loss charts using Chart.js.
 
 🏗️ Project Structure
 
 Stock-Trading-Platform/
-│
-├── fronted/             # React landing page
-│
-├── dashboard/           # Trading dashboard
-│   ├── src/
-│   └── package.json
-│
-├── backend/             # Node.js and Express backend
-│   ├── models/
-│   ├── schemas/
-│   ├── index.js
-│   └── package.json
-│
+├── fronted/       # React landing page
+├── dashboard/     # Trading dashboard
+├── backend/       # Node.js and Express backend
 └── README.md
 
 ⚙️ Installation and Setup
 
 Prerequisites
+
 Node.js
+
 MongoDB
+
 Git
+
 npm
 
 1. Clone the Repository
+
 git clone https://github.com/codebydhiraj144/stock-trading-platform-project.git
 cd stock-trading-platform-project
 
-2. Setup the Backend
+2. Install and Run Backend
 
 cd backend
 npm install
 
-Create a .env file inside the backend folder and add your configuration:
+Create a .env file and configure your MongoDB connection and required environment variables.
 
 PORT=3002
 MONGO_URL=your_mongodb_connection_string
 
-Replace MONGO_URL with the exact environment variable name used in your backend code.
+Use the exact environment variable name expected by your backend code.
 
 Start the backend:
+
 node index.js
 
-3. Setup the Frontend
-Open another terminal:
+3. Install and Run Frontend
+
+Open a new terminal:
 
 cd fronted
 npm install
 npm start
 
-4. Setup the Trading Dashboard
+4. Install and Run Dashboard
+
 Open another terminal:
+
 cd dashboard
 npm install
 npm start
