@@ -1,93 +1,59 @@
 📈 Stock Trading Platform – Zerodha Clone
 
 A full-stack stock trading simulation platform inspired by Zerodha, built using React.js, Node.js, Express.js, and MongoDB.
-
 The application allows users to explore stock market data, manage virtual portfolios, monitor holdings, and simulate buy and sell operations.
 
-🚀 Live Demo
 
-Landing Page: View Live Website
-
-Trading Dashboard: View Dashboard
-
-GitHub: View Source Code
 
 🛠️ Tech Stack
 
 Frontend
-
 React.js
-
 JavaScript (ES6+)
-
 React Router
-
 Axios
-
 Chart.js
-
 Material UI / Bootstrap
-
 Backend
-
 Node.js
-
 Express.js
-
 RESTful APIs
-
 Mongoose
-
 bcryptjs
 
 Database
-
 MongoDB
 
 Deployment
-
 Vercel
-
 Render
 
 ✨ Key Features
 
 1. User Authentication
-
 User registration and login.
-
 Password hashing using bcryptjs.
 
 User-specific portfolio data retrieval.
 
 2. Interactive Trading Dashboard
-
 Portfolio information and dashboard.
-
 Stock watchlist.
-
 Holdings and positions management.
-
 Order history.
 
-3. Buy and Sell Operations
-
+4. Buy and Sell Operations
 Simulated stock buying and selling.
-
 Interactive Buy/Sell interface.
-
 Updates holdings and positions after trading operations.
 
+
 4. Stock Market Data
-
 Yahoo Finance API integration for stock market quotes.
-
 Fallback price simulation when market data is unavailable.
 
 5. Portfolio Analytics
-
 Portfolio and investment information.
-
 Interactive profit/loss charts using Chart.js.
 
 🏗️ Project Structure
@@ -101,48 +67,35 @@ Stock-Trading-Platform/
 ⚙️ Installation and Setup
 
 Prerequisites
-
 Node.js
-
 MongoDB
-
 Git
-
 npm
 
 1. Clone the Repository
-
 git clone https://github.com/codebydhiraj144/stock-trading-platform-project.git
 cd stock-trading-platform-project
 
 2. Install and Run Backend
-
 cd backend
 npm install
 
 Create a .env file and configure your MongoDB connection and required environment variables.
-
 PORT=3002
 MONGO_URL=your_mongodb_connection_string
 
 Use the exact environment variable name expected by your backend code.
-
 Start the backend:
-
 node index.js
 
 3. Install and Run Frontend
-
 Open a new terminal:
-
 cd fronted
 npm install
 npm start
 
 4. Install and Run Dashboard
-
 Open another terminal:
-
 cd dashboard
 npm install
 npm start
@@ -179,15 +132,14 @@ in Dashboard
 
 
 
-🔮 Future Improvements
-Implement JWT-based authentication and authorization.
-Improve mobile responsiveness across the application.
-Add stronger trading validations and transaction handling.
-Enhance portfolio analytics and stock market visualizations.
+Future Improvements
+JWT-based authentication and authorization.
+Improved mobile responsiveness.
+Stronger trading validations and transaction handling.
+Enhanced portfolio analytics.
 
 ⚠️ Disclaimer
 This project is developed for educational and demonstration purposes. It simulates stock trading and does not execute real financial transactions. Stock prices may use simulated fallback values when external market data is unavailable.
 
 👨‍💻 Developer
 Dhiraj Kumar Gupta
-GitHub: codebydhiraj144
