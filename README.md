@@ -1,39 +1,118 @@
-# 📈 Stock Trading Platform (Zerodha Clone)
+📈 Stock Trading Platform – Zerodha Clone
 
-A comprehensive Full-Stack Web Application inspired by Zerodha. 
-This platform simulates a real-world trading experience with a landing page, user dashboard, and a robust backend.
+A full-stack stock trading simulation platform inspired by Zerodha, built using React.js, Node.js, Express.js, and MongoDB. This application allows users to explore stock market data, manage virtual portfolios, monitor holdings, and simulate buy and sell operations.
 
----
+🚀 Live Demo
+Landing Page: View Live Website
+Trading Dashboard: View Dashboard
+GitHub Repository: View Source Code
 
-## 🏗️ Project Structure
-The project is divided into three main components:
-* **`fronted`**: The landing page built with React.
-* **`dashboard`**: The trading interface (Holdings, Positions, Watchlist).
-* **`backend`**: Node/Express server with MongoDB schemas.
+🛠️ Tech Stack
+Frontend
+React.js
+JavaScript (ES6+)
+React Router
+Axios
+Chart.js
+Material UI / Bootstrap
+Backend
+Node.js
+Express.js
+RESTful APIs
+Mongoose
+bcryptjs
+Database
+MongoDB
+Deployment
+Vercel
+Render
 
----
+✨ Key Features
 
-## 🛠️ Tech Stack
+1. User Authentication
+User registration and login functionality.
+Password hashing using bcryptjs.
+User-specific portfolio data retrieval.
 
-### Frontend & Dashboard
-* **React.js**: For building a dynamic UI.
-* **React Router**: For seamless navigation.
-* **Chart.js**: To visualize stock data.
-* **Bootstrap**: For responsive styling.
+2. Interactive Trading Dashboard
+Dashboard displaying portfolio information.
+Stock watchlist to monitor selected stocks.
+Holdings and positions management.
+Order history to review simulated transactions.
 
-### Backend
-* **Node.js & Express**: Handling API requests.
-* **MongoDB & Mongoose**: Managing stock and user data.
+3. Buy and Sell Operations
+Simulated stock buying and selling.
+Interactive Buy/Sell interface.
 
----
+Updates to holdings and positions after trading operations.
 
-## 🚀 Features
-- **Modern Landing Page**: Clean, professional UI for the home, pricing, and about pages.
-- **Real-time Dashboard**: View current holdings and market positions.
-- **Stock Watchlist**: Keep track of your favorite stocks.
-- **Order Execution**: Simulate buying and selling with a "Buy/Sell" window.
-- **Data Visualization**: Charts to track portfolio performance.
+4. Stock Market Data
+Integrated Yahoo Finance API to fetch stock market quotes.
+Fallback price simulation when market data is unavailable.
 
+5. Portfolio Analytics
+Displays investment and portfolio information.
+Interactive charts and profit/loss visualizations using Chart.js.
+
+.
+
+🏗️ Project Structure
+
+Stock-Trading-Platform/
+│
+├── fronted/             # React landing page
+│
+├── dashboard/           # Trading dashboard
+│   ├── src/
+│   └── package.json
+│
+├── backend/             # Node.js and Express backend
+│   ├── models/
+│   ├── schemas/
+│   ├── index.js
+│   └── package.json
+│
+└── README.md
+
+⚙️ Installation and Setup
+
+Prerequisites
+Node.js
+MongoDB
+Git
+npm
+
+1. Clone the Repository
+git clone https://github.com/codebydhiraj144/stock-trading-platform-project.git
+cd stock-trading-platform-project
+
+2. Setup the Backend
+
+cd backend
+npm install
+
+Create a .env file inside the backend folder and add your configuration:
+
+PORT=3002
+MONGO_URL=your_mongodb_connection_string
+
+Replace MONGO_URL with the exact environment variable name used in your backend code.
+
+Start the backend:
+node index.js
+
+3. Setup the Frontend
+Open another terminal:
+
+cd fronted
+npm install
+npm start
+
+4. Setup the Trading Dashboard
+Open another terminal:
+cd dashboard
+npm install
+npm start
 
 ## 📸 Screenshots
 
@@ -67,13 +146,15 @@ in Dashboard
 
 
 
----
+🔮 Future Improvements
+Implement JWT-based authentication and authorization.
+Improve mobile responsiveness across the application.
+Add stronger trading validations and transaction handling.
+Enhance portfolio analytics and stock market visualizations.
 
-## ⚙️ Installation & Setup
+⚠️ Disclaimer
+This project is developed for educational and demonstration purposes. It simulates stock trading and does not execute real financial transactions. Stock prices may use simulated fallback values when external market data is unavailable.
 
-### 1. Clone the project
-```bash
-git clone https://github.com/codebydhiraj144/stock-trading-platform-project.git
-cd "Stock Trading Platform"
-
-
+👨‍💻 Developer
+Dhiraj Kumar Gupta
+GitHub: codebydhiraj144
